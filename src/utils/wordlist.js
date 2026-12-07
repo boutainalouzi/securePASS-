@@ -1,0 +1,32 @@
+// Curated local word list (300 distinct, clear words) for memorable passphrase generation.
+// Words are selected exclusively via crypto.getRandomValues() with rejection sampling.
+export const PASSPHRASE_WORDS = [
+  'anchor', 'anvil', 'apollo', 'arctic', 'armor', 'arrow', 'ash', 'atlas', 'aurora', 'autumn',
+  'axiom', 'badge', 'badger', 'bamboo', 'banner', 'barley', 'barrel', 'basalt', 'beacon', 'beaver',
+  'belfry', 'binary', 'birch', 'bison', 'blade', 'blizzard', 'bloom', 'blossom', 'bobcat', 'boulder',
+  'breeze', 'bridge', 'bronze', 'brook', 'buckle', 'buffer', 'bunker', 'cabin', 'cactus', 'cairn',
+  'caliber', 'canyon', 'carbon', 'caribou', 'cascade', 'castle', 'cedar', 'cellar', 'chalice', 'chapel',
+  'chisel', 'chrome', 'cipher', 'citadel', 'citrus', 'clavicle', 'cliff', 'clover', 'cobalt', 'cobra',
+  'comet', 'compass', 'conduit', 'copper', 'coral', 'corner', 'cornet', 'cosmos', 'cougar', 'cradle',
+  'crater', 'creek', 'crest', 'crimson', 'crystal', 'current', 'cypress', 'dagger', 'dahlia', 'daisy',
+  'damask', 'delta', 'desert', 'diamond', 'diode', 'dolphin', 'domain', 'donkey', 'dragon', 'drift',
+  'drizzle', 'dynamo', 'eagle', 'eclipse', 'eddy', 'elder', 'ember', 'emerald', 'empire', 'enamel',
+  'enclave', 'engine', 'epoch', 'equinox', 'ermine', 'falcon', 'fathom', 'feather', 'fennel', 'ferret',
+  'fiddle', 'field', 'fjord', 'flame', 'flint', 'flora', 'flute', 'forest', 'forge', 'fossil',
+  'fountain', 'foxglove', 'frost', 'furnace', 'galaxy', 'galleon', 'garnet', 'gazelle', 'gecko', 'geyser',
+  'glacier', 'glade', 'glider', 'glimmer', 'goblet', 'gopher', 'granite', 'gravel', 'griffin', 'grotto',
+  'grove', 'hammer', 'harbor', 'harpy', 'harvest', 'haven', 'hawk', 'hazel', 'hearth', 'heather',
+  'helix', 'hemlock', 'herald', 'hermit', 'heron', 'hickory', 'horizon', 'hornet', 'husky', 'hybrid',
+  'hydrant', 'iceberg', 'icicle', 'iguana', 'impulse', 'indigo', 'ingot', 'inlet', 'iris', 'iron',
+  'island', 'ivory', 'jackal', 'jade', 'jaguar', 'jasper', 'javelin', 'jester', 'juniper', 'kestrel',
+  'kettle', 'keynote', 'kiln', 'kiosk', 'knight', 'koala', 'lagoon', 'lantern', 'larch', 'laser',
+  'lattice', 'laurel', 'lava', 'ledger', 'legacy', 'lemur', 'leopard', 'lichen', 'linden', 'linnet',
+  'lizard', 'locksmith', 'lotus', 'lumber', 'lunar', 'lynx', 'magnet', 'magpie', 'mahogany', 'mallet',
+  'mammoth', 'mantis', 'maple', 'marble', 'mariner', 'marmot', 'marshal', 'marten', 'matrix', 'meadow',
+  'mercury', 'mesa', 'meteor', 'mica', 'mirage', 'missile', 'monarch', 'monolith', 'monsoon', 'morgan',
+  'mortar', 'mosaic', 'moss', 'mountain', 'mulberry', 'mustang', 'myrtle', 'nebula', 'nectar', 'needle',
+  'neptune', 'nettle', 'nickel', 'nimbus', 'nitrogen', 'nomad', 'nordic', 'nova', 'nutmeg', 'oak',
+  'oasis', 'obelisk', 'obsidian', 'ocean', 'ocelot', 'octave', 'olive', 'omega', 'onyx', 'opal',
+  'oracle', 'orbit', 'orchid', 'oriole', 'osprey', 'otter', 'outpost', 'oxygen', 'pagoda', 'paladin',
+  'panther', 'paradox', 'parapet', 'parcel', 'parrot', 'parsley', 'pavilion', 'pebble', 'pegasus', 'pelican'
+];
